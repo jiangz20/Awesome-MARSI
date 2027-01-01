@@ -1264,5 +1264,30 @@
     "verified_on": "2026-11-08",
     "added_on": "2026-11-08",
     "verification": "arXiv abstract-page metadata and abstract; code link verified with GitHub API when present"
+  },
+  {
+    "id": "2611.10439",
+    "short_name": "MixUA",
+    "title": "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction",
+    "authors": [
+      "Wang, Yunzhe",
+      "Unal, Mesut Erhan",
+      "Zhang, Sheng",
+      "Ghadar, Shabnam",
+      "Tang, Peng"
+    ],
+    "first_submitted": "2026-11-07",
+    "category": "experience",
+    "update_target": "Scoped memory shared across users and agents",
+    "summary_en": "Distills independent user-agent trajectories into lessons and stores each in a user-agent pair, user, agent or global scope, depending on whom it benefits and what it may disclose.",
+    "summary_zh": "将相互独立的用户与智能体交互轨迹提炼为经验，并按受益对象与可披露内容，分别存入用户-智能体对、用户、智能体或全局作用域。",
+    "evidence_boundary": "Sharing scoped lessons can improve later runs, but does not by itself show that the extraction procedure improves.",
+    "evidence_boundary_zh": "按作用域共享经验可改进后续运行，但并不单独证明经验提取流程本身变强。",
+    "paper_url": "https://arxiv.org/abs/2611.10439",
+    "pdf_url": "https://arxiv.org/pdf/2611.10439",
+    "code_url": null,
+    "verified_on": "2027-01-01",
+    "added_on": "2027-01-01",
+    "verification": "arXiv abstract-page metadata and abstract; code link verified with GitHub API when present"
   }
 ]
